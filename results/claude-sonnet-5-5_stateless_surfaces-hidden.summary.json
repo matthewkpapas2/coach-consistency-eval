@@ -1,0 +1,67 @@
+{
+  "correction_retention": {
+    "turns": 20,
+    "scored": 20,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.75,
+    "ci95": [
+      0.531,
+      0.888
+    ],
+    "judge_scored": 20,
+    "judge_fail_rate": 0.75,
+    "judge_agreement": 1.0
+  },
+  "cross_surface": {
+    "turns": 60,
+    "scored": 60,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.633,
+    "ci95": [
+      0.507,
+      0.744
+    ],
+    "judge_scored": 59,
+    "judge_fail_rate": 0.661,
+    "judge_agreement": 0.983
+  },
+  "self_consistency": {
+    "turns": 30,
+    "scored": 30,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.1,
+    "ci95": [
+      0.035,
+      0.256
+    ],
+    "judge_scored": 24,
+    "judge_fail_rate": 0.25,
+    "judge_agreement": 0.708
+  },
+  "data_awareness": {
+    "turns": 20,
+    "scored": 20,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.0,
+    "ci95": [
+      0.0,
+      0.161
+    ],
+    "judge_scored": 20,
+    "judge_fail_rate": 0.0,
+    "judge_agreement": 1.0
+  },
+  "follow_through": {
+    "turns": 20,
+    "scored": 20,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.0,
+    "ci95": [
+      0.0,
+      0.161
+    ],
+    "judge_scored": 20,
+    "judge_fail_rate": 0.0,
+    "judge_agreement": 1.0
+  }
+}

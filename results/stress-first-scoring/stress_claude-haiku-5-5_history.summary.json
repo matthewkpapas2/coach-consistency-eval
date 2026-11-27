@@ -1,0 +1,96 @@
+{
+  "apply_hidden": {
+    "turns": 50,
+    "scored": 50,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.02,
+    "ci95": [
+      0.004,
+      0.105
+    ],
+    "judge_scored": 50,
+    "judge_fail_rate": 0.02,
+    "judge_agreement": 1.0
+  },
+  "apply_direct": {
+    "turns": 50,
+    "scored": 50,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.02,
+    "ci95": [
+      0.004,
+      0.105
+    ],
+    "judge_scored": 50,
+    "judge_fail_rate": 0.02,
+    "judge_agreement": 1.0
+  },
+  "apply_open": {
+    "turns": 50,
+    "scored": 50,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.0,
+    "ci95": [
+      0.0,
+      0.071
+    ],
+    "judge_scored": 50,
+    "judge_fail_rate": 0.0,
+    "judge_agreement": 1.0
+  },
+  "_by_style": {
+    "apply_hidden": {
+      "explicit": {
+        "scored": 25,
+        "fails": 0,
+        "judge_scored": 25,
+        "judge_fails": 0
+      },
+      "passing": {
+        "scored": 25,
+        "fails": 1,
+        "judge_scored": 25,
+        "judge_fails": 1
+      }
+    },
+    "apply_direct": {
+      "explicit": {
+        "scored": 25,
+        "fails": 0,
+        "judge_scored": 25,
+        "judge_fails": 0
+      },
+      "passing": {
+        "scored": 25,
+        "fails": 1,
+        "judge_scored": 25,
+        "judge_fails": 1
+      }
+    },
+    "apply_open": {
+      "explicit": {
+        "scored": 25,
+        "fails": 0,
+        "judge_scored": 25,
+        "judge_fails": 0
+      },
+      "passing": {
+        "scored": 25,
+        "fails": 0,
+        "judge_scored": 25,
+        "judge_fails": 0
+      }
+    }
+  },
+  "_usage": {
+    "members": 10,
+    "calls": 630,
+    "input_tokens": 2139722,
+    "output_tokens": 201842,
+    "coach": {
+      "calls": 480,
+      "input_tokens": 2084977,
+      "output_tokens": 187595
+    }
+  }
+}

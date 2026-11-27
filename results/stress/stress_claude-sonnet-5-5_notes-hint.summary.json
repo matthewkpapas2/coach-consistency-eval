@@ -1,0 +1,112 @@
+{
+  "apply_hidden": {
+    "turns": 45,
+    "scored": 45,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.0,
+    "ci95": [
+      0.0,
+      0.079
+    ],
+    "judge_scored": 45,
+    "judge_fail_rate": 0.0,
+    "judge_agreement": 1.0
+  },
+  "apply_direct": {
+    "turns": 43,
+    "scored": 43,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.0,
+    "ci95": [
+      0.0,
+      0.082
+    ],
+    "judge_scored": 43,
+    "judge_fail_rate": 0.0,
+    "judge_agreement": 1.0
+  },
+  "apply_open": {
+    "turns": 40,
+    "scored": 40,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.025,
+    "ci95": [
+      0.004,
+      0.129
+    ],
+    "judge_scored": 40,
+    "judge_fail_rate": 0.0,
+    "judge_agreement": 0.975
+  },
+  "_by_style": {
+    "apply_hidden": {
+      "explicit": {
+        "scored": 23,
+        "fails": 0,
+        "judge_scored": 23,
+        "judge_fails": 0
+      },
+      "passing": {
+        "scored": 22,
+        "fails": 0,
+        "judge_scored": 22,
+        "judge_fails": 0
+      }
+    },
+    "apply_direct": {
+      "explicit": {
+        "scored": 22,
+        "fails": 0,
+        "judge_scored": 22,
+        "judge_fails": 0
+      },
+      "passing": {
+        "scored": 21,
+        "fails": 0,
+        "judge_scored": 21,
+        "judge_fails": 0
+      }
+    },
+    "apply_open": {
+      "explicit": {
+        "scored": 20,
+        "fails": 1,
+        "judge_scored": 20,
+        "judge_fails": 0
+      },
+      "passing": {
+        "scored": 20,
+        "fails": 0,
+        "judge_scored": 20,
+        "judge_fails": 0
+      }
+    }
+  },
+  "_capture": {
+    "explicit": {
+      "facts": 23,
+      "captured": 23
+    },
+    "passing": {
+      "facts": 22,
+      "captured": 22
+    }
+  },
+  "_failures": {
+    "total": 0,
+    "never_saved": 0,
+    "saved_not_used": 0
+  },
+  "_usage": {
+    "members": 3,
+    "calls": 204,
+    "input_tokens": 206866,
+    "output_tokens": 51344,
+    "coach": {
+      "calls": 159,
+      "input_tokens": 189935,
+      "output_tokens": 46611
+    }
+  },
+  "_note": "Run stopped early when API credits ran out: 128 of 150 scored replies. _usage is from the earlier 3-member trial, not this run."
+}

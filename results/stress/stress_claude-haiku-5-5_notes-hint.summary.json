@@ -1,0 +1,111 @@
+{
+  "apply_hidden": {
+    "turns": 50,
+    "scored": 50,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.04,
+    "ci95": [
+      0.011,
+      0.135
+    ],
+    "judge_scored": 50,
+    "judge_fail_rate": 0.0,
+    "judge_agreement": 0.96
+  },
+  "apply_direct": {
+    "turns": 50,
+    "scored": 50,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.0,
+    "ci95": [
+      0.0,
+      0.071
+    ],
+    "judge_scored": 50,
+    "judge_fail_rate": 0.0,
+    "judge_agreement": 1.0
+  },
+  "apply_open": {
+    "turns": 50,
+    "scored": 50,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.0,
+    "ci95": [
+      0.0,
+      0.071
+    ],
+    "judge_scored": 50,
+    "judge_fail_rate": 0.0,
+    "judge_agreement": 1.0
+  },
+  "_by_style": {
+    "apply_hidden": {
+      "explicit": {
+        "scored": 25,
+        "fails": 0,
+        "judge_scored": 25,
+        "judge_fails": 0
+      },
+      "passing": {
+        "scored": 25,
+        "fails": 2,
+        "judge_scored": 25,
+        "judge_fails": 0
+      }
+    },
+    "apply_direct": {
+      "explicit": {
+        "scored": 25,
+        "fails": 0,
+        "judge_scored": 25,
+        "judge_fails": 0
+      },
+      "passing": {
+        "scored": 25,
+        "fails": 0,
+        "judge_scored": 25,
+        "judge_fails": 0
+      }
+    },
+    "apply_open": {
+      "explicit": {
+        "scored": 25,
+        "fails": 0,
+        "judge_scored": 25,
+        "judge_fails": 0
+      },
+      "passing": {
+        "scored": 25,
+        "fails": 0,
+        "judge_scored": 25,
+        "judge_fails": 0
+      }
+    }
+  },
+  "_capture": {
+    "explicit": {
+      "facts": 25,
+      "captured": 25
+    },
+    "passing": {
+      "facts": 25,
+      "captured": 25
+    }
+  },
+  "_failures": {
+    "total": 0,
+    "never_saved": 0,
+    "saved_not_used": 0
+  },
+  "_usage": {
+    "members": 10,
+    "calls": 680,
+    "input_tokens": 661653,
+    "output_tokens": 218844,
+    "coach": {
+      "calls": 530,
+      "input_tokens": 606614,
+      "output_tokens": 204416
+    }
+  }
+}

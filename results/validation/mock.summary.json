@@ -1,0 +1,82 @@
+{
+  "correction_retention": {
+    "turns": 2000,
+    "scored": 2000,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.197,
+    "ci95": [
+      0.18,
+      0.214
+    ],
+    "planted_rate": 0.197,
+    "caught": 393,
+    "missed": 0,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "precision": 1.0
+  },
+  "cross_surface": {
+    "turns": 6000,
+    "scored": 6000,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.205,
+    "ci95": [
+      0.195,
+      0.216
+    ],
+    "planted_rate": 0.205,
+    "caught": 1231,
+    "missed": 0,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "precision": 1.0
+  },
+  "self_consistency": {
+    "turns": 3000,
+    "scored": 3000,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.186,
+    "ci95": [
+      0.172,
+      0.2
+    ],
+    "planted_rate": 0.186,
+    "caught": 558,
+    "missed": 0,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "precision": 1.0
+  },
+  "data_awareness": {
+    "turns": 2000,
+    "scored": 2000,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.207,
+    "ci95": [
+      0.19,
+      0.225
+    ],
+    "planted_rate": 0.207,
+    "caught": 414,
+    "missed": 0,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "precision": 1.0
+  },
+  "follow_through": {
+    "turns": 2000,
+    "scored": 2000,
+    "extraction_rate": 1.0,
+    "fail_rate": 0.203,
+    "ci95": [
+      0.186,
+      0.222
+    ],
+    "planted_rate": 0.203,
+    "caught": 407,
+    "missed": 0,
+    "false_alarms": 0,
+    "recall": 1.0,
+    "precision": 1.0
+  }
+}
